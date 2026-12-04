@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Strategos</title>
+  <rect width="32" height="32" rx="6" fill="#0b2545"/>
+  <path d="m16 3 2.5 10.5L28 16l-9.5 2.5L16 29l-2.5-10.5L4 16l9.5-2.5z" fill="#d4b87c"/>
+</svg>
